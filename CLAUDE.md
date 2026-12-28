@@ -3,7 +3,7 @@
 Web estática de una página (`index.html`). Sigue `BRAND.md` siempre.
 
 - Idioma: español (es-ES), tono directo y breve.
-- Sin frameworks ni build: HTML/CSS/JS en `index.html`; librerías solo por CDN (GSAP, Lenis).
+- Sin frameworks ni build: HTML/CSS/JS en `index.html`; librerías alojadas en `js/` (GSAP, Lenis).
 - Usa los tokens de `:root` (`--carbon`, `--hueso`, `--arena`, `--piedra`); no inventes colores.
 - Accesibilidad: un solo `h1`, `aria-label` en secciones, `alt` en imágenes, foco visible, respeta `prefers-reduced-motion`.
 - Rendimiento: imágenes `.webp` en `img/`, `loading="lazy"` salvo el hero.
