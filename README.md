@@ -3,9 +3,9 @@
 > No hacemos logos. Hacemos markas.
 
 Web de **MARKA**, estudio creativo de branding, redes, vídeo y campañas.
-Sitio estático de una sola página (HTML + CSS + JS inline; GSAP y Lenis por CDN).
+Sitio estático de una sola página (HTML + CSS + JS inline; GSAP y Lenis en `js/`).
 
-- **Producción:** https://marka-estudio.vercel.app/
+- **Producción:** https://www.markaestudio.app/
 - **El Plató de MARKA** (calendario, guiones y métricas de campañas): https://claude.ai/artifact/Q3UYhiDue8dgG3om5Lowmn
 - **Instagram:** https://www.instagram.com/marka.studio/
 - **Contacto:** markastudio20@gmail.com
@@ -30,15 +30,15 @@ python3 -m http.server 8000   # y abre http://localhost:8000
 
 ## Flujo de trabajo
 
-1. `main` = lo que está publicado.
+1. `main` = copia del código de la web. Desde el 28 dic 2026 no publica: el repo está desconectado de Vercel.
 2. Cada cambio o web nueva va en su propia rama (`web/cliente-x`, `mejora/home`).
-3. Abre un Pull Request: Vercel genera una **URL de vista previa** para enseñarla antes de publicar.
-4. Al fusionar en `main`, se publica solo.
+3. Abre un Pull Request para revisarla.
+4. Publicar es un paso aparte (ver abajo). Después, deja `main` igual que lo publicado.
 5. Tareas e ideas en **Issues** (hay plantillas); el tablero en **Projects**.
 
 ## Publicar
 
-- **Vercel (actual):** importa el repo, sin build, directorio raíz. Despliegue automático.
+- **Vercel (actual):** se publica a mano con la CLI, solo los archivos de la web, en el proyecto `marka-estudio`. No publiques el repo entero: contiene documentos internos.
 - **GitHub Pages (alternativa):** Settings → Pages → Deploy from branch `main` / root.
 
 

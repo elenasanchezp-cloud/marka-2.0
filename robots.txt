@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://marka-estudio.vercel.app/sitemap.xml
+
+Sitemap: https://www.markaestudio.app/sitemap.xml
